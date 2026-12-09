@@ -1,20 +1,20 @@
 {
-  "name": "shazamio_core",
-  "package": "shazamio_core",
-  "version": "1.0.0",
-  "title": "مكتبة shazamio_core — مكتبة shazamio_core للغة APL للغة APL",
-  "description": "مكتبة shazamio_core للغة APL. كلمات عربية للغة APL تلف حزمة shazamio_core.",
-  "entry": "shazamio_core_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "shazamio_core"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "shazamio_core"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-shazamio_core"
+ "name": "shazamio_core",
+ "package": "shazamio_core",
+ "version": "1.0.0",
+ "title": "مكتبة shazamio_core للغة APL",
+ "description": "مكتبة shazamio_core للغة APL. كلمات عربية للغة APL تلف حزمة shazamio_core.",
+ "entry": "shazamio_core_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "shazamio_core"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "shazamio_core"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-shazamio_core"
 }
