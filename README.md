@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة shazamio_core للغة APL
 
 مكتبة shazamio_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `shazamio_core`.
